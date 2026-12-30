@@ -87,3 +87,7 @@ Le jeu n'a ni compte, ni publicité, ni outil de statistiques. Les scores, les n
 | `index.html` | La page du jeu, pour la télé et le téléphone |
 | `jeu.js` | Le fonctionnement du jeu |
 | `style.css` | Les couleurs et la mise en page |
+
+## Licence
+
+Ce jeu est sous [licence MIT](LICENSE) : vous pouvez l'utiliser, le modifier et le partager gratuitement, à condition de conserver la mention de l'auteur et le texte de la licence.
